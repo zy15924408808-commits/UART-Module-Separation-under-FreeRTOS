@@ -1,0 +1,23 @@
+# 当前 Keil 工程的编译输出目录
+/MDK-ARM/freertos_uart_f103c8t6/
+
+# 生成在输出目录之外的汇编列表文件
+/MDK-ARM/*.lst
+
+# Keil 个人界面配置
+*.uvguix.*
+
+# Keil 工程备份
+*.uvprojx.bak
+*.uvoptx.bak
+*.uvguix.*.bak
+*.uvprojx~
+*.uvoptx~
+
+# CubeMX 本地生成管理记录
+/.mxproject
+
+# 操作系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
